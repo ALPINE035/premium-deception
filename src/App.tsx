@@ -62,7 +62,7 @@ const BookCover = () => {
   return (
     <div className="relative w-64 md:w-80 aspect-[2/3] bg-white shadow-2xl shadow-dusty-rose/30 rounded-sm overflow-hidden transform transition-transform duration-700 group-hover:rotate-[-2deg] group-hover:scale-[1.02] flex flex-col">
       <img 
-        src="https://storage.googleapis.com/static.aistudio.google.com/attachments/268f7495-9276-488b-9679-24f469279581/input_file_0.png?v=1" 
+        src="/cover.png" 
         alt="Premium Deception Book Cover" 
         className="w-full h-full object-cover"
         referrerPolicy="no-referrer"
