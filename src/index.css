@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Dancing+Script:wght@500&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-cursive: "Dancing Script", cursive;
+
+  --color-blush: #f7e8e8;
+  --color-rose: #e8c4c4;
+  --color-dusty-rose: #c98b8b;
+  --color-warm-cream: #faf6f0;
+  --color-pale-sage: #e8ede6;
+  --color-sage: #a8b89e;
+  --color-ink: #2d2020;
+  --color-soft-ink: #4a3030;
+  --color-peach: #f0d5c8;
+  --color-peach-dark: #c9886a;
+  --color-lavender: #e0d8ec;
+  --color-taupe: #8a7070;
+}
+
+@layer base {
+  body {
+    @apply bg-warm-cream text-ink font-serif antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
