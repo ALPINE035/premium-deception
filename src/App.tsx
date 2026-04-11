@@ -11,7 +11,8 @@ import {
   ArrowRight, 
   BookOpen, 
   User, 
-  Heart
+  Heart,
+  Instagram
 } from 'lucide-react';
 
 const TikTokIcon = ({ className }: { className?: string }) => (
@@ -387,6 +388,10 @@ const Footer = () => {
           <a href="https://www.tiktok.com/@n0eliabl00m" target="_blank" rel="noopener noreferrer" className="text-rose/40 hover:text-rose transition-colors">
             <TikTokIcon className="w-5 h-5" />
           </a>
+          <a href="https://www.instagram.com/n0eliabl00m?igsh=MWpmaWI3ejJrbDMxYg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="text-rose/40 hover:text-rose transition-colors">
+    <Instagram className="w-5 h-5" />
+  </a>
+</div>
         </div>
       </div>
     </footer>
