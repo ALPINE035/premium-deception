@@ -29,22 +29,22 @@ const TikTokIcon = ({ className }: { className?: string }) => (
 const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 md:px-12 py-5 bg-warm-cream/90 backdrop-blur-md border-b border-rose/30">
-      <a href="#" className="font-cursive text-2xl text-dusty-rose hover:text-rose transition-colors">
+      <a href="#" title="Premium Deception Home" className="font-cursive text-2xl text-dusty-rose hover:text-rose transition-colors">
         Noelia Bloom
       </a>
       <ul className="hidden md:flex gap-10 list-none">
         <li>
-          <a href="#about" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
+          <a href="#about" title="Read about Premium Deception" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
             The Book
           </a>
         </li>
         <li>
-          <a href="#author" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
+          <a href="#author" title="About Noelia Bloom" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
             About
           </a>
         </li>
         <li>
-          <a href="#waitlist" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
+          <a href="#waitlist" title="Join the waitlist" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
             Stay in the Loop
           </a>
         </li>
@@ -66,7 +66,6 @@ const BookCover = () => {
         src="/cover.png" 
         alt="Premium Deception Book Cover" 
         className="w-full h-full object-cover"
-        referrerPolicy="no-referrer"
       />
       
       {/* Spine Shadow */}
@@ -109,12 +108,14 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a 
             href="#waitlist" 
+            title="Join the early access waitlist"
             className="px-8 py-4 bg-dusty-rose text-white font-serif text-xs tracking-widest uppercase hover:bg-[#b07070] transition-all transform hover:-translate-y-0.5 shadow-lg shadow-dusty-rose/20"
           >
             Get early access
           </a>
           <a 
             href="#about" 
+            title="Learn more about the book"
             className="px-8 py-4 border border-rose text-dusty-rose font-serif text-xs tracking-widest uppercase hover:bg-blush transition-all"
           >
             Read more
@@ -389,9 +390,8 @@ const Footer = () => {
             <TikTokIcon className="w-5 h-5" />
           </a>
           <a href="https://www.instagram.com/n0eliabl00m?igsh=MWpmaWI3ejJrbDMxYg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="text-rose/40 hover:text-rose transition-colors">
-    <Instagram className="w-5 h-5" />
-  </a>
-</div>
+            <Instagram className="w-5 h-5" />
+          </a>
         </div>
       </div>
     </footer>
