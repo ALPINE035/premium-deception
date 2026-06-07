@@ -45,13 +45,13 @@ const Navbar = () => {
           </a>
         </li>
         <li>
-          <a href="https://www.amazon.com/dp/B0..." target="_blank" rel="noopener noreferrer" title="Order on Amazon Kindle" className="font-serif text-[10px] tracking-[0.2em] uppercase text-dusty-rose font-bold hover:text-rose transition-colors">
+          <a href="https://a.co/d/02SO9QLH" target="_blank" rel="noopener noreferrer" title="Order on Amazon Kindle" className="font-serif text-[10px] tracking-[0.2em] uppercase text-dusty-rose font-bold hover:text-rose transition-colors">
             Order Now
           </a>
         </li>
       </ul>
       <a 
-        href="https://www.amazon.com/dp/B0..." 
+        href="https://a.co/d/02SO9QLH" 
         target="_blank"
         rel="noopener noreferrer"
         className="md:hidden font-serif text-[10px] tracking-[0.2em] uppercase text-dusty-rose font-semibold"
@@ -110,7 +110,7 @@ const Hero = () => {
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a 
-            href="https://www.amazon.com/dp/B0..." 
+            href="https://a.co/d/02SO9QLH" 
             target="_blank"
             rel="noopener noreferrer"
             title="Order Kindle edition on Amazon"
