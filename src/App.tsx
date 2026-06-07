@@ -12,7 +12,8 @@ import {
   BookOpen, 
   User, 
   Heart,
-  Instagram
+  Instagram,
+  ExternalLink
 } from 'lucide-react';
 
 const TikTokIcon = ({ className }: { className?: string }) => (
@@ -44,16 +45,18 @@ const Navbar = () => {
           </a>
         </li>
         <li>
-          <a href="#waitlist" title="Join the waitlist" className="font-serif text-[10px] tracking-[0.2em] uppercase text-taupe hover:text-dusty-rose transition-colors">
-            Stay in the Loop
+          <a href="https://www.amazon.com/dp/B0..." target="_blank" rel="noopener noreferrer" title="Order on Amazon Kindle" className="font-serif text-[10px] tracking-[0.2em] uppercase text-dusty-rose font-bold hover:text-rose transition-colors">
+            Order Now
           </a>
         </li>
       </ul>
       <a 
-        href="#waitlist" 
+        href="https://www.amazon.com/dp/B0..." 
+        target="_blank"
+        rel="noopener noreferrer"
         className="md:hidden font-serif text-[10px] tracking-[0.2em] uppercase text-dusty-rose font-semibold"
       >
-        Join
+        Order
       </a>
     </nav>
   );
@@ -90,7 +93,7 @@ const Hero = () => {
       >
         <div className="flex items-center justify-center md:justify-start gap-3 mb-6">
           <div className="w-8 h-[1px] bg-dusty-rose" />
-          <span className="text-[10px] tracking-[0.3em] uppercase text-dusty-rose font-medium">A Memoir</span>
+          <span className="text-[10px] tracking-[0.3em] uppercase text-dusty-rose font-bold">Out Now</span>
         </div>
         
         <h1 className="text-5xl md:text-7xl lg:text-8xl mb-4 leading-[0.95]">
@@ -107,11 +110,13 @@ const Hero = () => {
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a 
-            href="#waitlist" 
-            title="Join the early access waitlist"
-            className="px-8 py-4 bg-dusty-rose text-white font-serif text-xs tracking-widest uppercase hover:bg-[#b07070] transition-all transform hover:-translate-y-0.5 shadow-lg shadow-dusty-rose/20"
+            href="https://www.amazon.com/dp/B0..." 
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Order Kindle edition on Amazon"
+            className="px-8 py-4 bg-dusty-rose text-white font-serif text-xs tracking-widest uppercase hover:bg-[#b07070] transition-all transform hover:-translate-y-0.5 shadow-lg shadow-dusty-rose/20 flex items-center justify-center gap-2"
           >
-            Get early access
+            Order on Kindle <ExternalLink className="w-3 h-3" />
           </a>
           <a 
             href="#about" 
@@ -301,13 +306,13 @@ const Waitlist = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <span className="text-[10px] tracking-[0.4em] uppercase text-rose font-medium block mb-8">Coming Soon</span>
+          <span className="text-[10px] tracking-[0.4em] uppercase text-rose font-medium block mb-8">Stay Connected</span>
           <h2 className="text-4xl md:text-6xl text-blush mb-6 leading-tight">
-            Be the first to know<br />when it <span className="italic text-rose">drops</span>
+            The story <span className="italic text-rose">continues</span>
           </h2>
           <p className="text-rose/60 text-lg mb-12 max-w-lg mx-auto font-serif">
-            No spam. No matchmaking. Just a heads-up when the book is live — 
-            and the occasional dispatch from behind the scenes.
+            Join the inner circle for exclusive updates, behind-the-scenes dispatches, 
+            and to be the first to hear about upcoming projects.
           </p>
 
           {status === 'success' ? (
